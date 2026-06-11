@@ -1,10 +1,11 @@
 # AlphaAgent 🎯
 
 > **Autonomous LLM agent for opportunity detection on prediction markets**
+> 🚧 **Concept / design document** — the code for this project is not published yet. This README describes the target design.
 
 [![Python](https://img.shields.io/badge/Python-3.12-3572A5?style=flat-square)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)]()
+[![Status](https://img.shields.io/badge/Status-Design_stage-yellow?style=flat-square)]()
 
 AlphaAgent is a multi-agent pipeline that continuously monitors prediction markets (Polymarket, Manifold) to detect high-value opportunities. It aggregates real-time news, historical market data and social sentiment to generate per-market confidence scores — fully automated, no manual analysis needed.
 
